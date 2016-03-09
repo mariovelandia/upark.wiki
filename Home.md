@@ -4,7 +4,7 @@ Ver en el siguiente [LINK](https://color.adobe.com/es/create/color-wheel/?copy=t
 
 ------
 
-### # Referentes
+### Referentes
 
 Hola comparto con ustedes algunos links interesantes para el proyecto . 
 
